@@ -20,7 +20,7 @@ RUN rm -rf /etc/ssh/sshd_config && cd /etc/ssh && \
 # RUN wget -O /usr/local/bin/vpn https://github.com/githubaunglaymyanmar/Railwayv2ray/raw/refs/heads/main/vpn && wget -O /usr/local/bin/xray2 https://github.com/githubaunglaymyanmar/Railwayv2ray/raw/refs/heads/main/xray2  \
 #     chmod +x /usr/local/bin/vpn && chmod +x /usr/local/bin/xray2
 RUN wget -O /usr/local/bin/vpn https://github.com/githubaunglaymyanmar/Railwayv2ray/raw/refs/heads/main/vpn && \
-    cd /okokok
+   # cd /okokok
     wget -O /usr/local/bin/xray2 https://github.com/githubaunglaymyanmar/Railwayv2ray/raw/refs/heads/main/xray2 && \
     chmod +x /usr/local/bin/vpn /usr/local/bin/xray2
 
